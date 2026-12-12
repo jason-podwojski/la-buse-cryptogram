@@ -4,6 +4,7 @@ Code, data and results behind the report *The La Buse cryptogram: a symbol-by-sy
 
 - Repository: https://github.com/jason-podwojski/la-buse-cryptogram
 - Report, web version: https://claude.ai/artifact/EfkBKxSqsV9ut8y5bRyi9h
+- Report, permanent record: https://doi.org/10.5281/zenodo.25118712
 - Report, PDF: [`docs/report.pdf`](docs/report.pdf)
 - Working log of every session, including approaches that failed: [`docs/working-log.md`](docs/working-log.md)
 
@@ -94,6 +95,6 @@ Code: MIT, see [`LICENSE`](LICENSE). Report, figure, transcription and logs: CC 
 
 ## Cite
 
-Podwojski, J. (2026). *The La Buse cryptogram: a symbol-by-symbol reading and tests for a hidden message.* https://github.com/jason-podwojski/la-buse-cryptogram
+Podwojski, J. (2026). *The La Buse cryptogram: a symbol-by-symbol reading and tests for a hidden message.* Zenodo. https://doi.org/10.5281/zenodo.25118712
 
 Corrections and counter-arguments are welcome: open an issue, or write to jason.podwojski@outlook.com.

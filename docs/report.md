@@ -1,6 +1,6 @@
 # The La Buse cryptogram: a symbol-by-symbol reading and tests for a hidden message
 
-Dec 11, 2026 · Jason Podwojski · <jason.podwojski@outlook.com>
+Dec 11, 2026 · Jason Podwojski · <jason.podwojski@outlook.com> · DOI [10.5281/zenodo.25118712](https://doi.org/10.5281/zenodo.25118712)
 
 ## Summary
 
