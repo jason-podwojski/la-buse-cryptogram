@@ -1,0 +1,9 @@
+REAL residue n=172 IoC=0.0663 | readable n=345 IoC=0.0825
+order test (quadgram mean, z vs shuffles): residue -13.46 z=5.6 | readable -10.97 z=13.2
+residue: identity-key score -13.462 | best key found by blind hill-climb -12.786
+  same hill-climb on shuffled residue (overfit baseline): -13.222 +- 0.138
+transform -> share re-readable as French: [('as-is', 0.05), ('reversed', 0.0), ('every 3rd', 0.0), ('every 2nd', 0.0), ('caesar+9', 0.0), ('caesar+8', 0.0)]
+K count whole text: 4 | W,X,Y: [0, 0, 0]
+readable share by line: [0.65, 0.53, 1.0, 0.97, 0.97, 0.97, 1.0, 0.57, 0.39, 0.41, 0.87, 0.67, 0.03, 0.77, 0.84, 0.38, 0.0]
+CONTROL (true French + 12% dot flips + 5% random), 30 runs: residue 29%+-12 | resIoC 0.052+-0.006 | order z 4.6+-1.8 | digit share 0.52+-0.05
+REAL digit share of residue 0.64 vs whole 0.67

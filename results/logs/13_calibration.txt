@@ -1,0 +1,6 @@
+tau=3.0: real readable 25.1% | shuffled 1.1% | clean recipe 98.8% | clean voyage 100.0%
+tau=3.4: real readable 68.7% | shuffled 1.5% | clean recipe 98.8% | clean voyage 100.0%
+tau=3.8: real readable 75.6% | shuffled 7.3% | clean recipe 98.8% | clean voyage 100.0%
+tau=4.2: real readable 79.9% | shuffled 15.7% | clean recipe 98.8% | clean voyage 100.0%
+tau=4.6: real readable 83.2% | shuffled 32.6% | clean recipe 98.8% | clean voyage 100.0%
+tau=5.0: real readable 85.1% | shuffled 42.6% | clean recipe 98.8% | clean voyage 100.0%

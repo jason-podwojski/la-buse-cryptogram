@@ -1,0 +1,19 @@
+ 1  A PRE JME Z une paire de dijon<pijon> tires K ET
+ 2  2 DOEURS S Q E SE A J tete cher al F une ko rt
+ 3  fils<filt> vins<tins> hier<hien> recu<tecu> prenez une cuillere<culliere>
+ 4  demi elle E foutre<fovtre> fous en faites une ong at
+ 5  mettez sur ke pat aide la perso<perto> ti tous N
+ 6  voulez<vpulez> ol vs prenez 2 let casse sur le chemin
+ 7  il faute<fautq> peut<oeut> soit<toit> a moitie<noitie> cou ue
+ 8  pour<povr> empecher<enpecger> une femme D H RENG T VOUS NA VEEU
+ 9  A VOUS SE RER LA DO B au crea<cfea> et pour V EN
+10  GR A AI ET P or epingle ouai<ouei> U ILE TU RLORE
+11  IL J four<nour> la inedite<irepite> run chien tu pq un
+12  le rende<nende> la merde bien te C JE ET SUR RUN
+13  VO V LE N QU IL NI SEIU D F K U UEFE MM R qi
+14  veut se faire D UN H messe<metse> de tes / U D re
+15  dans du U I O O un dormir un ho meres<mmres>
+16  S CF V MM / PL FAUT N rend rend<reud> L QU
+17  UND IF FUR Q E CIE E FUR T ET LES L
+{"n": 517, "res_frac": 0.3327, "res_ioc": 0.0663, "res_dig": 0.6395, "edits_per_100": 7.5362, "res": "aprejmezketdoeurssqeseajfendhrengtvousnaveeuavoussererladobvengraaietpuileturloreiljcjeetsurrunvovlenquilniseiudfkuuefemmrdunhuduiooscfvmmplfautnlquundiffurqecieefurtetlesl"}
+whole-text IoC 0.0771 digit-set share 0.669

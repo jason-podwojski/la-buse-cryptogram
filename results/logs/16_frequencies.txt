@@ -1,0 +1,19 @@
+read 337 unread 180
+
+rank  read part      unread part    ordinary French
+ 1    e 19.0%        e 17.8%        e 14.7%
+ 2    u  9.8%        r  9.4%        s  7.9%
+ 3    i  6.5%        n  8.9%        a  7.6%
+ 4    n  6.5%        t  8.3%        i  7.5%
+ 5    r  6.5%        u  7.8%        t  7.2%
+ 6    t  6.5%        i  6.7%        n  7.1%
+ 7    o  5.9%        f  4.4%        r  6.6%
+ 8    a  5.6%        l  4.4%        u  6.3%
+ 9    l  5.3%        s  4.4%        o  5.8%
+10    s  4.5%        d  3.9%        l  5.5%
+
+correlation of symbol frequencies: unread vs read 0.94 | unread vs French 0.89 | read vs French 0.94
+expected if same key (two samples of the read part, same sizes): 0.89 +- 0.04
+expected if unread used a different letter-to-symbol key:        0.00 +- 0.20  (max of 2000: 0.71)
+repeated 3-symbol groups in unread: [('rep', 2), ('ren', 2), ('eng', 2), ('run', 2), ('len', 2), ('dre', 2), ('fur', 2)]
+repeated 4-symbol groups in unread: []

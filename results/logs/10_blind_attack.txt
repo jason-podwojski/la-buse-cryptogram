@@ -1,0 +1,16 @@
+restart 0: score -6674
+restart 1: score -6055
+restart 2: score -6485
+restart 3: score -6482
+restart 4: score -6440
+restart 5: score -6367
+restart 6: score -6359
+restart 7: score -6027
+restart 8: score -7119
+restart 9: score -6628
+restart 10: score -6092
+restart 11: score -6547
+
+chars recovered: 84.5%   key letters correct: 78.3% of 23
+true : aprejmezunepairedepijontiresketdoeurssqeseajtetecheralfunekortfilttinshientecuprenezunecullieredemielleefovtrefousenfait
+solve: aprejmezunepairedepijonsiretbesdoeurttqeteajsesecheralfuneborsfilssinthiensecuprenezunecullieredemielleefoysrefoutenfais

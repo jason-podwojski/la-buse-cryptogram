@@ -1,0 +1,31 @@
+768 candidate keys
+WHOLE TEXT: standard key -11.81 | best 3:
+   -11.81  pairs, by columns | grid rot270+mirror | Xrot0 | dots as is
+   -11.81  La Ronciere (pairs, by rows) | grid rot0 | Xrot0 | dots as is
+   -13.75  pairs, by columns | grid rot270+mirror | Xrot90+mirror | dots as is
+   best key that reads differently from the standard one: -13.75; median over all keys -18.29
+
+PER LINE: standard-key score, best alternative key, and what best-of-768 gives on the same glyphs shuffled
+ 1 std -11.25 | best alt -12.23 (z=+3.8 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot0+mirror | dots as is -> aprejmezxnepairedepijontiresket
+ 2 std -13.29 | best alt -13.51 (z=+0.7 vs shuffled best) pairs, by columns | grid rot270 | Xrot0 | dots as is -> doaunsmasaejtataclanehburagont
+ 3 std -10.91 | best alt -13.16 (z=+1.1 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot180+mirror | dots as is -> filzzinzhienzecuprenesuneculliere
+ 4 std -10.42 | best alt -11.81 (z=+1.9 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot0+mirror | dots as is -> demielleefoytrefoxsenfaitesxneonga
+ 5 std -10.92 | best alt -12.66 (z=+2.1 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot0+mirror | dots as is -> mettezsxrkepataiedelapertotitoxsn
+ 6 std -11.70 | best alt -13.25 (z=+1.8 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot0+mirror | dots as is -> ypxlezolysprenezletcassesxrlech
+ 7 std -12.03 | best alt -13.56 (z=+1.2 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot0+mirror | dots as is -> eminilfaxtqoexttoitanoitiecoxxe
+ 8 std -12.33 | best alt -12.79 (z=+3.5 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot90+mirror | dots as is -> potrenpecgersnefemmedhrengvtosunat
+ 9 std -10.82 | best alt -13.30 (z=+1.0 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot180+mirror | dots as is -> quavouzzererladobaucgeaezpourve
+10 std -11.88 | best alt -12.93 (z=+0.8 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot270 | dots as is -> ngraaieyporepingleoseisileysrlor
+11 std -10.77 | best alt -12.45 (z=+2.9 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot180+mirror | dots as is -> eiljnourlairepizerunchienzupqun
+12 std -9.33 | best alt -10.59 (z=+3.5 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot90+mirror | dots as is -> lenendelamerdebienvecjeevusrrs
+13 std -14.48 | best alt -14.26 (z=-0.2 vs shuffled best) pairs skipping J (I/J merged) | grid rot270 | Xrot90+mirror | dots as  -> suludasetidsivaithbcttsabarrfe
+14 std -10.86 | best alt -11.33 (z=+2.9 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot90+mirror | dots as is -> itesvuefairedsnhmevuedevedre
+15 std -13.58 | best alt -15.19 (z=-1.4 vs shuffled best) pairs, by columns | grid rot270+mirror | Xrot90+mirror | dots as is -> danudssioosqndormirsnhommr
+16 std -13.63 | best alt -14.62 (z=+0.5 vs shuffled best) pairs skipping J (I/J merged) | grid rot270 | Xrot90+mirror | dots swa -> bxxhatsslcaouvrebrgebugcf
+17 std -12.62 | best alt -14.44 (z=-0.6 vs shuffled best) pairs, by columns | grid rot270 | Xrot0 | dots as is -> uurdibbunmaciaabuntathash
+
+UNREAD STRETCHES together (161 glyphs): standard -12.81 | best alternative -14.52 | shuffled best-of-all-keys -15.01 +- 0.35
+   -12.81 pairs, by columns | grid rot270+mirror | Xrot0 | dots as is -> sqeseajfunekortfilttinspertotitousndhrengtngraaietporjnourla
+   -12.81 La Ronciere (pairs, by rows) | grid rot0 | Xrot0 | dots as is -> sqeseajfunekortfilttinspertotitousndhrengtngraaietporjnourla
+   -14.52 pairs, by columns | grid rot270 | Xrot0 | dots as is -> smasaejburagontbihttirspantotitousrdlnarktrkneeiatponjrounhe
+   -14.52 La Ronciere (pairs, by rows) | grid rot0+mirror | Xrot0 | dots as is -> smasaejburagontbihttirspantotitousrdlnarktrkneeiatponjrounhe

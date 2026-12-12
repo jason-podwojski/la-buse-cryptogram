@@ -1,0 +1,19 @@
+517 letters; 906 selections in 5 families
+
+line picks           17 selections | most French-like: letter 4 from the end of each line         z=+0.8 | best z expected by chance 1.8 +- 0.5 | p=0.99
+                        reads: skinolonurpumeoul
+columns              63 selections | most French-like: columns 24-25 read down                    z=+2.5 | best z expected by chance 2.3 +- 0.4 | p=0.30
+                        reads: tifuneitrtsetienetilenetefteomdlsl
+every nth letter    819 selections | most French-like: every 29th from letter 27                  z=+3.0 | best z expected by chance 3.0 +- 0.3 | p=0.39
+                        reads: ennetsanertejusnl
+number sequences      4 selections | most French-like: prime positions                            z=+1.1 | best z expected by chance 1.0 +- 0.7 | p=0.41
+                        reads: prjeeadpnktsejelotiinrzlmletesgeuklpivepltehnliuveceetavrraeerleutlinu
+around the marks      3 selections | most French-like: two letters after each mark                z=+0.5 | best z expected by chance 0.8 +- 0.7 | p=0.70
+                        reads: doledroopl
+
+letter 1 of each line                                adfdmvepqnelnideu
+letter 1 from the end of each line                   ttetnheeernuqerql
+diagonal down-right                                  aoliezfeeoiriuoru
+diagonal down-left                                   trentuivauctdnqlr
+letters just before and after each non-letter mark   tdzlediomp
+the glyphs with a dot outside the shape, plus the D  jjfpnpfd

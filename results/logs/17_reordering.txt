@@ -1,0 +1,24 @@
+13 unread stretches: ['aprejmez', 'qeseaj', 'funekortfilttinshientecu', 'efovtre', 'pertotitousn', 'dhrengt', 'vengraaietpor', 'jnourlairepiter', 'unlenen', 'runvovlenquilniseiudfku', 'hmetsedete', 'resscfvmm', 'nrendreudlquundiffurqecieefurtetlesl']
+
+A. Each stretch: is it more French-like reversed or re-ordered than as written?  (cost per letter, lower = more French)
+stretch                                        as is reversed best alt  best alternative, and how it compares with the same search on shuffled letters
+aprejmez                                        4.80    6.53     5.53  blocks of 3 reversed (offset 0) -> rpamjeze (z=+1.3)
+qeseaj                                          6.32    5.42     5.42  reversed -> jaeseq (z=+0.6)
+funekortfilttinshientecu                        4.39    5.22     4.86  blocks of 2 reversed (offset 0) -> ufenoktriftlitsnihneetuc (z=+0.7)
+efovtre                                         3.36    6.14     3.42  blocks of 4 reversed (offset 0) -> vofeert (z=-1.4)
+pertotitousn                                    3.84    5.13     3.93  de-interleave halves -> pietrotuostn (z=-0.0)
+dhrengt                                         6.28    6.56     5.15  blocks of 2 reversed (offset 1) -> drhnetg (z=-1.3)
+vengraaietpor                                   4.62    5.29     4.32  blocks of 4 reversed (offset 0) -> gneviaaropter (z=-0.3)
+jnourlairepiter                                 4.35    5.12     3.91  blocks of 5 reversed (offset 2) -> njalruoiperiret (z=-1.9)
+unlenen                                         3.91    5.07     4.15  de-interleave halves -> unnelne (z=+0.7)
+runvovlenquilniseiudfku                         5.11    6.08     4.56  blocks of 6 reversed (offset 0) -> vovnuriuqneliesinlukfdu (z=-1.3)
+hmetsedete                                      3.88    3.86     3.73  blocks of 5 reversed (offset 1) -> hestemeted (z=+0.0)
+resscfvmm                                       5.67    5.70     4.70  blocks of 4 reversed (offset 3) -> servfcsmm (z=-0.4)
+nrendreudlquundiffurqecieefurtetlesl            4.65    5.61     5.05  de-interleave halves -> nurreqnedcrieeuedfluqrutuentdl (z=+1.0)
+all stretches pooled: as written 4.65 | reversed 5.50 | shuffled 5.65
+
+B. Anagrams: windows of 5-10 letters whose letters rearrange into a French word
+ exact letters: 62 windows are anagrams (shuffled letters give 48.6 +- 10.7); of 7+ letters: 16 (shuffled 10.9 +- 4.9)
+   longest: jnourlaire=journalier, airepiter=piraterie, engraaie=araignee, ngraaiet=garantie, graaietp=piratage, etsedete=detestee, shiente=ethnies, titousn=soutint, aietpor=operait, jnourla=journal, urlaire=laurier, etsedet=deteste, tsedete=deteste, rendreu=endurer
+ allowing one dot slip: 167 windows are anagrams (shuffled letters give 135.9 +- 15.0); of 7+ letters: 49 (shuffled 36.3 +- 9.2)
+   longest: jnourlaire=journalier, rqecieefur=frederique*, engraaiet=araignees*, raaietpor=preparait*, ourlairep=prevaloir*, airepiter=piraterie, engraaie=araignee, ngraaiet=garantie, graaietp=piratage, airepite=aperitif*, ovlenqui=livourne*, metsedet=endettes*, etsedete=detestee, aprejme=majoree*

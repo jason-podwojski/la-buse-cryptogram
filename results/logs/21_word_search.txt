@@ -1,0 +1,72 @@
+
+APREJMEZ   (context: � une paire de pigeons)   chance level for these letters: 4.58 +- 0.54 per letter
+    2.40  apprenez                     add p (double); drop j (odd glyph); m>n dot
+    2.74  a prenez                     drop j (odd glyph); m>n dot
+    3.17  [a] prenez                   drop j (odd glyph); m>n dot
+    3.57  apres mes                    drop j (odd glyph); add s; z>s ear
+    3.65  a prennes                    drop j (odd glyph); m>n dot; add n (double); z>s ear
+    3.70  apre mes                     drop j (odd glyph); z>s ear
+
+QESEAJ   (context: 2 coeurs � t�te cheval)   chance level for these letters: 4.49 +- 0.61 per letter
+    4.75  reseau [j]                   q>r dot; add u
+    4.86  cette a [j]                  q>c ear; s>t dot; add t (double)
+    4.95  cette aj                     q>c ear; s>t dot; add t (double)
+    5.08  cesse a [j]                  q>c ear; add s (double)
+    5.09  ces fait                     q>c ear; e>f dot; j>i dot; add t
+    5.15  ces fai                      q>c ear; e>f dot; j>i dot
+
+EFOVTRE   (context: cuill�re de miel � vous en faites un onguent)   chance level for these letters: 4.27 +- 0.38 per letter
+    3.36  [e] foutre                   v>u dot
+    3.57  foutre                       e>f dot; drop f; v>u dot
+    4.15  [e] votre                    f>v ear; drop v
+    4.21  ef outre                     v>u dot
+    4.36  effort re                    add f (double); v>r hand
+    4.38  ete outre                    add t; f>e dot; v>u dot
+
+PERTOTITOUSN   (context: sur le passage de la � voulez)   chance level for these letters: 4.00 +- 0.33 per letter
+    3.68  par toi tous                 e>a ear; drop t; drop n
+    3.72  persos tous                  t>s dot; t>s dot; drop i; drop n
+    3.75  perso ti tous                t>s dot; drop n
+    3.76  par toi tous [n]             e>a ear; drop t
+    3.80  persos [i] tous              t>s dot; t>s dot; drop n
+    3.80  persos tous [n]              t>s dot; t>s dot; drop i
+
+DHRENGT   (context: pour emp�cher une femme � vous n'avez qu'�)   chance level for these letters: 5.16 +- 0.67 per letter
+    4.59  [d] grenat                   h>g dot; g>a stroke
+    4.78  dh rangs                     e>a ear; t>s dot
+    4.80  [d] granit                   h>g dot; e>a ear; g>i stroke
+    4.80  dire pas                     h>i stroke+dot; n>p stroke; g>a stroke; t>s dot
+    4.94  dire nat                     h>i stroke+dot; g>a stroke
+    5.03  dire mit                     h>i stroke+dot; n>m dot; g>i stroke
+
+HMETSEDETE   (context: se faire d'un � [?] dre dans du vin)   chance level for these letters: 4.29 +- 0.37 per letter
+    3.63  [h] messe cette              t>s dot; d>c dot; add t (double)
+    3.65  [h] mette cette              s>t dot; d>c dot; add t (double)
+    3.76  hesse cette                  drop m; t>s dot; d>c dot; add t (double)
+    3.79  [h] masse cette              e>a ear; t>s dot; d>c dot; add t (double)
+    3.81  [h] messe dette              t>s dot; add t (double)
+    3.82  [h] mette dette              s>t dot; add t (double)
+
+FUNEKORT   (context: t�te cheval �)   chance level for these letters: 4.28 +- 0.41 per letter
+    3.77  fun alors                    e>a ear; k>l dot; t>s dot
+    3.81  [f] une lors                 k>l dot; t>s dot
+    3.82  fume lors                    n>m dot; k>l dot; t>s dot
+    3.93  fumee lors                   n>m dot; add e (double); k>l dot; t>s dot
+    3.94  lune lors                    f>l stroke; k>l dot; t>s dot
+    4.02  [f] un alors                 e>a ear; k>l dot; t>s dot
+
+VENGRAAIETPOR   (context: et pour � �pingle ou aiguille)   chance level for these letters: 4.34 +- 0.38 per letter
+    3.58  venir baie tour              g>i stroke; a>b dot; p>o dot; o>u ear
+    3.63  venir baies pour             g>i stroke; a>b dot; t>s dot; add u
+    3.64  venir a ai et pour           g>i stroke; add u
+    3.64  venir baies par              g>i stroke; a>b dot; t>s dot; o>a hand
+    3.64  venir a ai et par            g>i stroke; o>a hand
+    3.77  venir baie trop              g>i stroke; a>b dot; p>r stroke; r>p stroke
+
+JNOURLAIREPITER   (context: sur l'oreille � un chien turc)   chance level for these letters: 4.27 +- 0.29 per letter
+    3.18  jour faire pisser            drop n; l>f stroke; t>s dot; add s (double)
+    3.25  jour faire poser             drop n; l>f stroke; i>o stroke; t>s dot
+    3.29  pour faire pisser            j>p stroke; drop n; l>f stroke; t>s dot; add s (double)
+    3.29  jour faire potter            drop n; l>f stroke; i>o stroke; add t (double)
+    3.35  [j] pour faire pisser        n>p stroke; l>f stroke; t>s dot; add s (double)
+    3.36  pour faire poser             j>p stroke; drop n; l>f stroke; i>o stroke; t>s dot

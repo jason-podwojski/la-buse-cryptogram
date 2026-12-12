@@ -1,0 +1,24 @@
+139 checked by eye of 522
+aprejmezunepairedepijontiresket
+2doeursqeseajtetecheralfunekort
+filttinshientecuprenezuneculliere
+demielleefovtrefousenfaitesuneongat
+mettezsurkepataiedelapertotitousn
+vpulezolvsprenez2letcassesurlech
+eminilfautqoeuttoitanoitiecouue
+povrenpecgerunefemmedhrengtvousnave
+quavoussererladobaucgeaetpourve
+ngraaietporepingleoueiuileturlor
+eiljnourlairepiterunchientupqun
+lenendelamerdebientecjeetsurru
+nvovlenquilniseiudfkuunefemmrq
+iveutsefairedunhmetsedete#dre
+dansduui*oouqndormirunhommr
+esscfvmm/plfautnrendreudlq
+uundiffurqecieefurtetlesl
+gap median 12.0 px, robust sd 3.0
+wide gaps (>4 sd): [(15, 8, 9, 27), (15, 9, 10, 40), (17, 10, 11, 29)]
+left margins: [39, 36, 36, 35, 35, 67, 34, 33, 25, 22, 25, 26, 21, 26, 25, 24, 26]
+right ends: [1121, 1072, 1132, 1130, 1128, 1142, 1099, 1139, 1029, 1080, 1034, 1016, 1001, 990, 998, 933, 939]
+{'n': 517, 'res_frac': 0.387, 'res_ioc': 0.064, 'res_dig': 0.655, 'edits_per_100': 8.202}
+K count 4 total letters 517

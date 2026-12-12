@@ -1,0 +1,6 @@
+src/out/
+src/oldlex.json
+src/La Buse symbol*
+__pycache__/
+*.pyc
+freemmax_oa/

@@ -1,0 +1,2 @@
+(2410, 2980) solid 65%, +tentative 80%, +weak 99%
+still unmarked: ['j', 'run', 'u', '*', '/']

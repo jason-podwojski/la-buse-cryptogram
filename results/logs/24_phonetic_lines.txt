@@ -1,0 +1,18 @@
+shuffled baseline cost/letter 3.58 +- 0.40 (30-letter chunks)
+ 1 [z=-0.9] apr ~aimes<ejmez> une ~peres<pairede> ~pion<pijon> tir ~etc<esket>
+ 2 [z=-2.5] 2 ~coeur<doeurs> ~recettes<qeseajtete> cher alf une ~cocktail<kortfiltt>
+ 3 [z=-2.1] ~ainsi<inshi> en secu<tecu> prenez une ~cul<cull> ~hyeres<ierede>
+ 4 [z=-1.9] ~miel<mielle> ~foutre<efovtre> fous en faites une ~omaha<ongat>
+ 5 [z=-1.8] mettez ~turc<surke> ~pattes<pataiede> la ~perso<pertot> I tous N
+ 6 [z=-2.3] ~voulait<vpule> ~solvay<zolvs> prenez 2 les<let> ~cas<casse> sur le chemin
+ 7 [z=-1.9] il ~autre<fautq> peut<oeut> ~toi<toit> a ~moitie<noiti> ~ecoute<ecouue>
+ 8 [z=-3.1] pour<povr> ~empecher<enpecger> une ~femmes<femmed> ~rang<hrengt> vous N ~avec<avequ>
+ 9 [z=-2.3] a vous ~serait<serer> ~cadeaux<ladobauc> ~gea<geaet> pour ~wang<veng>
+10 [z=-2.2] ~ressort<raaietpor> epingle ou ~evil<eiuile> sur<tur> ~lors<lorei>
+11 [z=-1.2] lino<ljno> ~hurler<urlair> ~fois<epiter> ~indien<unchien> tu ~prince<pqun>
+12 [z=-2.7] le ~mandela<nendela> merde ~bien<bient> ~hesite<ecjeet> ~sur<surr> un
+13 [z=-0.9] ~voulant<vovlen> qu il ni ~zeus<seiudf> ~lune<kuune> ~henri<femmrqi>
+14 [z=-2.6] veut ~serais<sefaired> un ~mais<hmetse> ~des<dete> # dre
+15 [z=-0.3] dans ~cuit<duui> * ~poux<oouq> N dormir U ~monkeys<nhommres>
+16 [z=-0.6] ~seum<scfvmm> / ~plot<plfaut> N rendre ~udc<udlqu>
+17 [z=-1.7] un ~diffuse<diffu> ~recit<rqecie> ~heure<efurtet> les L

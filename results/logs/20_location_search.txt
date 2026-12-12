@@ -1,0 +1,29 @@
+== A. hand readings checked against the drawn symbols
+  tiresket                   -> tiresles                   tirez les                          k>l dot, t>s dot
+  doeurs                     -> coeurs                     coeurs                             d>c dot
+  kepataiedela               -> lepasajedela               le passage de la                   k>l dot, t>s dot, i>j dot
+  vpulezolvsprenez           -> voulezplusprenez           voulez. Plus, prenez               p>o dot, o>p dot, v>u dot
+  toitanoitiecouue           -> soitamoitiecouve           soit a moitie couve                t>s dot, n>m dot, u>v dot
+  povrenpecgerunefemme       -> pourempecherunefemme       pour empecher une femme            v>u dot, n>m dot, g>h dot
+  quavoussererladobaucgea    -> quavoussererladobauchea    qu'a vous serrer la debauchee      g>h dot
+  epingleoueiuileturloreil   -> epingleoueguilesurloreil   epingle ou aiguille sur l'oreille  i>g stroke, t>s dot
+  delamerdebientecje         -> delamerdebiensecje         de la merde bien seche             t>s dot
+  unchientupq                -> unchienturq                un chien turc                      p>r stroke
+  dansduui                   -> dansduvi                   dans du vi[n]                      u>v dot
+  oouqndormirunhomm          -> pourndormirunhomm          pour endormir un homme             o>p dot, q>r dot
+  unefemmrqiveutsefairedun   -> unefemmrqiveutsefairedun   une femme qui veut se faire d'un   as drawn
+  fovtrefousenfaitesuneongat -> fovtrefousenfaitesuneongat [s]oufre, vous en faites un onguent as drawn
+
+== B. treasure / navigation vocabulary, fuzzy (dot flips allowed), real text vs 300 shuffles
+  real hits: 0   shuffled: 0.2 +- 0.4
+
+== C. letter-coded digits (a e i o u = 1-5, l m n r = 6-9)
+  runs of 5+ digit-letters: real 17, shuffled 22.9 +- 2.6; longest real 10
+   leoueiuile   = 6245235362   (context ...reping[leoueiuile]turlor...)
+   nourlaire    = 845961392   (context ...oreilj[nourlaire]piteru...)
+   emiellee     = 27326622   (context ...liered[emiellee]fovtre...)
+   urloreil     = 59649236   (context ...iuilet[urloreil]jnourl...)
+   ulliere      = 5663292   (context ...ezunec[ulliere]demiel...)
+   unlenen      = 5862828   (context ...entupq[unlenen]delame...)
+   ormirun      = 4973958   (context ...oouqnd[ormirun]hommre...)
+   eminil       = 273836   (context ...urlech[eminil]fautqo...)

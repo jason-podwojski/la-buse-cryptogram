@@ -1,0 +1,32 @@
+unread letters: 180   as written they score -12.88 (shuffled: -15.09 +- 0.35) -- higher is more French-like
+
+scheme                                                       score      z  output starts
+Vigenere, best of 19 keywords, both directions              -16.75   +2.9  
+running key: readable text minus unread                     -17.67   +2.1  uynlrwnfnaxejfizvnueulnudlbjfbxlapoatg
+alphabet shifted, best of 25 shifts                         -17.17   +1.5  
+pointer: letter n places further on                         -14.42   +1.0  pejurppoutotjlrchfstpnnecneceupeuceeri
+pairs as grid reference (line, position), start 0           -13.65   +0.8  epoinctivetcteznidumtaeultnlaicdntettr
+pointer: nth symbol of the same line                        -14.47   +0.6  aeejnajreuhu2srrtueeceihnnnheeshtentle
+autokey: minus previous unread letter                       -18.09   +0.5  pcnfdsvroomwjwptrgedcmddiapffpbwjglysk
+shift by the letter directly above                          -18.38   +0.4  qjezkillvzrdmzewoyqubcpzmjkxawwjhzmbjd
+pointer: running count through readable text (cumulative)   -14.47   +0.2  uihpulslzpcnitmenuluuedjmahtoerureelae
+pointer: letter n places back                               -15.01   +0.0  leqserpfoeoreoceaaetaenfaetkfeffiofhnn
+pairs as grid reference (position, line), start 1           -14.28   +0.0  aajsentaamrtauditrdutardinqdolettpegeo
+pointer: nth letter of the readable text, from its end      -15.91   -0.1  trdlhrluolnlthiuilnmdriourroinmolirlau
+plus own position in line                                   -18.47   -0.1  bruioslhyncpmwdtnfmrvygkoxyouaqspzgsrk
+pointer: nth letter of the whole text                       -16.73   -0.2  aeejnajrdjpjanmjijereimupiiuipzujiijrj
+minus own position in line                                  -18.51   -0.3  znoaegxrivitowhvndilnoegipocgkyytbgqne
+running key: unread minus whole text from start             -18.28   -0.4  aaaaaaaawropaboqkavgifspdcpqdoofqjznke
+minus own line number                                       -18.35   -0.4  zoqdildyocqcyhdslcimprcfiqqfkpefbkqbzr
+add the letter directly above                               -18.66   -0.4  qzgjqkzdfjdzwnmayoagjmbjodyhomotjnwhvf
+pairs as grid reference (position, line), start 0           -14.81   -0.5  edieentoucstlefrcrrtpueqoenpfeptenjtaa
+shift by the letter directly below                          -18.70   -0.7  lczoulixwjzmprpkjyciobdykowbnccprzmxom
+pointer: nth letter of the readable text                    -14.13   -0.8  utraejaeiaeaueiloapnrsidissdoeedaosael
+pairs as grid reference (line, position), start 1           -15.16   -1.0  eklemiemraostefrcueetiaomiuu/ettdnnmeu
+running key: unread minus readable text                     -18.49   -1.1  gcnpjenvnadwrvsbfngwgpngxpzrvzdpalmahu
+running key: unread plus readable text                      -18.82   -1.6  ucvtjuvdtihmjxsnvvogcxxkzxnzfllbipaixu
+
+24 schemes tried; by chance alone the best z among that many is about +2.
+
+aprejmez as alphabet numbers: [1, 16, 18, 5, 10, 13, 5, 26] sum 94
+as line/position pairs: [(1, 16, 'e', 'e'), (18, 5, '-', 'd'), (10, 13, 'p', 'i'), (5, 26, 'o', '-')]
