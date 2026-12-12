@@ -102,7 +102,7 @@ for n,s in enumerate(sym):
         lab={'#':'?','*':'blot','/':'/ ?'}[s['ch']]
         if corr[n]!=s['ch']: lab='?→'+corr[n]; f=font(17,'-Bold'); d.text((cx+(CW-d.textlength(lab,font=f))/2,ly),lab,font=f,fill=RED)
     elif corr[n]!=s['ch']:
-        lab="%s→%s"%(s['ch'],'∅' if corr[n]=='_' else corr[n]); f=font(17,'-Bold'); d.text((cx+(CW-d.textlength(lab,font=f))/2,ly),lab,font=f,fill=ORG)
+        lab="%s→%s"%(s['ch'],'–' if corr[n]=='_' else corr[n]); f=font(17,'-Bold'); d.text((cx+(CW-d.textlength(lab,font=f))/2,ly),lab,font=f,fill=ORG)
     else:
         f=font(19); d.text((cx+(CW-d.textlength(s['ch'],font=f))/2,ly-1),s['ch'],font=f,fill=PUR if num else (0,0,0))
 # run bars
@@ -120,7 +120,7 @@ for k,(o,c,fr,en) in enumerate(RUNS):
             while sz>11 and max(d.textlength(fr,font=font(sz,'-Oblique')),d.textlength(en,font=font(sz,'-Bold')))>w: sz-=1
             d.text((x0,yy+7),fr,font=font(sz,'-Oblique'),fill=(70,70,70)); d.text((x0,yy+9+sz+2),en,font=font(sz,'-Bold'),fill=COL)
         else:
-            t="(continues)" if (ln,a,b)<main else "(continued)"; t="↳ "+t if (ln,a,b)>main else t+" ↴"
+            t="(continues)" if (ln,a,b)<main else "(continued)"; t=t   # plain text only: arrow glyphs are missing from some Windows fonts
             d.text((x0,yy+7),t,font=font(12),fill=COL)
 _c="Annotation, readings and layout © 2026 Jason Podwojski (jason.podwojski@outlook.com). Cryptogram symbols reproduced from the plate in C. de La Roncière, Le Flibustier mystérieux, 1934."
 d.line([LM,H-52,W-30,H-52],fill=(190,190,190),width=1); d.text((LM,H-40),_c,font=font(16),fill=(70,70,70))

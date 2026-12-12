@@ -2,6 +2,7 @@
 
 Code, data and results behind the report *The La Buse cryptogram: a symbol-by-symbol reading and tests for a hidden message* (Jason Podwojski, December 2026).
 
+- Repository: https://github.com/jason-podwojski/la-buse-cryptogram
 - Report, web version: https://claude.ai/artifact/EfkBKxSqsV9ut8y5bRyi9h
 - Report, PDF: [`docs/report.pdf`](docs/report.pdf)
 - Working log of every session, including approaches that failed: [`docs/working-log.md`](docs/working-log.md)
@@ -72,7 +73,7 @@ Be clear about this before relying on any result.
 
 ## Notes for anyone rerunning
 
-- Tests that use random shuffles are seeded and should reproduce exactly on the same library versions. Small differences are possible across versions of `numpy` and `wordfreq`.
+- Tests that use random shuffles are seeded. A run on Windows reproduced every figure in the logs of a Linux run exactly. Small differences remain possible across versions of `numpy` and `wordfreq`.
 - French letter statistics are built from the `wordfreq` word list, not from a text corpus, so they lack cross-word context.
 - `oldlex.py` builds a 1600 to 1790 word list from the open [FreEMmax_OA](https://github.com/FreEM-corpora/FreEMmax_OA) corpus, which is not included here. Clone it, then run `python src/oldlex.py path/to/freemmax_oa/0_source` from the `src` folder and rerun step 22. Without it, step 22 uses the modern list plus a short hand-picked period list; the candidates for the four hard stretches are the same either way.
 - `grid.py` looks for DejaVu Sans, then Segoe UI or Arial. With a different font the figure's lettering will differ slightly.
@@ -93,6 +94,6 @@ Code: MIT, see [`LICENSE`](LICENSE). Report, figure, transcription and logs: CC 
 
 ## Cite
 
-Podwojski, J. (2026). *The La Buse cryptogram: a symbol-by-symbol reading and tests for a hidden message.*
+Podwojski, J. (2026). *The La Buse cryptogram: a symbol-by-symbol reading and tests for a hidden message.* https://github.com/jason-podwojski/la-buse-cryptogram
 
 Corrections and counter-arguments are welcome: open an issue, or write to jason.podwojski@outlook.com.

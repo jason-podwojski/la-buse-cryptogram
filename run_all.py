@@ -35,7 +35,8 @@ def main():
     for name, cmd, what in STEPS:
         if want and not any(w in name for w in want): continue
         t = time.time(); print(f"{name:22s} {what} ...", end=" ", flush=True)
-        r = subprocess.run([sys.executable] + cmd, cwd=SRC, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")   # so accented letters survive on Windows
+        r = subprocess.run([sys.executable] + cmd, cwd=SRC, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
         with open(os.path.join(LOG, name + ".txt"), "w", encoding="utf-8") as f:
             f.write(r.stdout); f.write(("\n--- stderr ---\n" + r.stderr) if r.returncode else "")
         print(("ok" if r.returncode == 0 else "FAILED") + f"  ({time.time() - t:.0f}s)")

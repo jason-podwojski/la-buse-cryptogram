@@ -71,7 +71,7 @@ Seven further glyphs carry a dot outside the shape, so each could be either lett
 
 The figure below shows every symbol with its reading.
 
-&#91;image: The cryptogram symbol by symbol: each cell is one drawn mark cut from the scan, with its letter beneath. Green bars are solid readings, blue dashed bars tentative readings, orange dotted bars weak gap-fillers. Red boxes mark the three unexplained marks; purple boxes the two numerals.\]
+&#91;image: The cryptogram symbol by symbol: each cell is one drawn mark cut from the scan, with its letter beneath. Green bars are solid readings, blue dashed bars tentative readings, orange dotted bars weak gap-fillers. Red boxes mark the three unexplained marks; purple boxes the two numerals. A copyright line runs along the foot.\]
 
 *Each cell is one drawn mark with its letter beneath. Green: solid reading. Blue dashed: tentative. Orange dotted: weak gap-filler. Red box: unexplained mark. Purple box: numeral. Orange letters show a letter as drawn and the letter the reading needs.*
 
@@ -214,23 +214,25 @@ Two things would move the question forward: a legible second copy to compare sym
 
 ## Materials and how to reproduce
 
-Every result in this report comes from a short Python script run on the scan and on the transcription derived from it.
+Every result in this report comes from a short Python script run on the scan and on the transcription derived from it. The code, data and the output of every test are public at [github.com/jason-podwojski/la-buse-cryptogram](https://github.com/jason-podwojski/la-buse-cryptogram). One command, `python run_all.py`, rebuilds everything from the scan in about a minute; a run on Windows reproduced the figures of a run on Linux exactly.
 
 | File | What it does |
 | --- | --- |
-| `La Buse symbol transcription.csv` | One row per mark: line, position, reading, key cell, dotted or not, how it was checked, notes |
-| `La Buse symbol grid.png` | The figure in this report |
+| `results/La Buse symbol transcription.csv` | One row per mark: line, position, reading, key cell, dotted or not, how it was checked, notes |
+| `results/La Buse symbol grid.png` | The figure in this report |
+| `seg.py`, `glyphs.py`, `sym.py`, `read.py`, `dots.py`, `final.py` | Read the symbols from the scan and build the transcription |
+| `grid.py` | Draws the figure; holds the readings at three confidence levels |
 | `labuse.py` | Blind attack on the re-enciphered text |
-| `repair.py` | Error model based on the key's geometry; splits the text into readable runs and residue; corrupted-French controls |
+| `repair.py`, `calib.py`, `tests.py` | Error model based on the key's geometry; splits the text into readable runs and residue; corrupted-French controls |
 | `keys.py` | The 768 rearranged keys |
 | `freq.py` | Symbol frequencies, read part against unread part |
 | `scramble.py` | Reversal, block re-ordering and anagram tests |
 | `refs.py` | Letters as numbers, pointers, grid references and running keys |
-| `select.py` | The 906 letter-selection rules |
+| `selection.py` | The 906 letter-selection rules |
 | `hunt.py` | Reading checks, treasure vocabulary search, digit runs |
-| `mend.py`, `ear.py`, `guess.py` | Word search for the unread stretches: slips, by-ear spellings, period vocabulary, context guesses |
+| `mend.py`, `ear.py`, `guess.py`, `phon.py` | Word search for the unread stretches: slips, by-ear spellings, period vocabulary, context guesses |
 | `oldlex.py` | Builds the 1600 to 1790 word list from the FreEMmax corpus |
-| `La Buse cryptogram log.md` | Working log of all fifteen sessions, including the approaches that failed |
+| `docs/working-log.md` | Working log of all sessions, including the approaches that failed |
 
 French letter statistics come from the `wordfreq` package. The scripts need `numpy`, `opencv` and `Pillow`.
 

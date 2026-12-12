@@ -1,6 +1,6 @@
 as drawn         guess (by ear)     French                      cost      z  slips needed
 
-qeseaj           qesecj             que s�che(z)                 0.8   -4.8  a>c stroke
+qeseaj           qesecj             que sèche(z)                 0.8   -4.8  a>c stroke
 qeseaj           pesez              pesez                        3.6   -1.7  q>p stroke+dot, -a, -j, +z
 qeseaj           qesoit             que ce soit                  2.8   -3.0  -e, a>o hand, j>i dot, +t
 
@@ -8,23 +8,23 @@ funekort         eunekord           et une corde                 1.4   -5.1  f>e
 funekort         dunekord           d'une corde                  1.7   -5.2  f>d stroke, -t, +d
 funekort         eunekourt          et une courte                0.7   -5.9  f>e dot, +u
 
-filttins         fildetin           fil d'�tain                  2.2   -4.5  -t, +d, +e, -s
+filttins         fildetin           fil d'étain                  2.2   -4.5  -t, +d, +e, -s
 filttins         filsdun            fils d'un                    3.0   -3.5  -t, t>s dot, i>d stroke+dot, +u, -s
 filttins         filetun            fil et un                    3.0   -2.9  -t, +e, -i, +u, -s
 
 tecu             turk               turc                         4.5   -1.1  -e, -c, +r, +k
-tecu             tetu               t�tu                         2.2   -2.7  -c, +t
-tecu             tue                tu�                          3.8   -1.3  -e, -c, +e
+tecu             tetu               têtu                         2.2   -2.7  -c, +t
+tecu             tue                tué                          3.8   -1.3  -e, -c, +e
 
 pertotitousn     portesivousn       porte, si vous en            2.2   -4.7  -e, +o, -o, +e, t>s dot, t>v turned
 pertotitousn     personkevous       personne que vous            2.6   -4.6  t>s dot, -t, +n, i>k stroke, +e, t>v turned, -n
 pertotitousn     persondontvous     personne dont vous           2.6   -4.3  t>s dot, -t, +n, +d, i>o stroke, +n, +v, -n
-pertotitousn     partoutouvous      partout o� vous              2.2   -4.6  e>a ear, +u, i>o stroke, +u, t>v turned, -n
+pertotitousn     partoutouvous      partout où vous              2.2   -4.6  e>a ear, +u, i>o stroke, +u, t>v turned, -n
 
-dhrengt          detrensint         d'�tre enceinte              3.2   -2.8  -h, +e, +t, +s, g>i stroke, +n
+dhrengt          detrensint         d'être enceinte              3.2   -2.8  -h, +e, +t, +s, g>i stroke, +n
 dhrengt          danjandre          d'engendrer                  5.1   -0.6  -h, -r, e>a ear, g>j ear, +a, +n, +d, t>r hand, +e
 dhrengt          dangroser          d'engrosser                  4.2   -1.6  -h, -r, e>a ear, +r, +o, t>s dot, +e, +r
-dhrengt          deranje            d�ranger                     3.4   -1.9  -h, +e, e>a ear, g>j ear, -t, +e
+dhrengt          deranje            déranger                     3.4   -1.9  -h, +e, e>a ear, g>j ear, -t, +e
 dhrengt          dharange           d'haranguer                  2.1   -3.9  +a, e>a ear, -t, +e
 dhrengt          dechanje           de changer                   3.9   -1.8  +e, +c, -r, e>a ear, g>j ear, -t, +e
 dhrengt          derendre           de rendre                    3.8   -1.4  -h, +e, -g, +d, t>r hand, +e
@@ -35,7 +35,7 @@ vengraai         angrese            engraisser                   3.0   -2.8  -v,
 vengraai         vangrai            vengerai                     1.1   -6.7  e>a ear, -a
 
 jnourlairepiter  pourlafairepiser   pour la faire pisser         1.3   -7.5  -j, n>p stroke, +a, +f, t>s dot
-jnourlairepiter  pourlafairepeter   pour la faire p�ter          1.7   -6.5  -j, n>p stroke, +a, +f, -i, +e
+jnourlairepiter  pourlafairepeter   pour la faire péter          1.7   -6.5  -j, n>p stroke, +a, +f, -i, +e
 jnourlairepiter  pourlefairekiter   pour le faire quitter        1.7   -6.6  -j, n>p stroke, +e, +f, -p, +k
 jnourlairepiter  unjourlairepeter   un jour ...                  1.0   -7.5  +u, jn swapped, -i, +e
 
@@ -46,8 +46,8 @@ unlenen          onlanduit          on l'enduit                  3.4   -3.0  u>o
 
 fkunefemm        ekunefemm          et qu'une femme              0.3   -6.8  f>e dot
 
-hmetsedete#dre   hometsedetendre    homme et se d�tendre         0.2   -8.0  +o, #>n unknown mark
-hmetsedete#dre   hometsedefendre    homme et se d�fendre         0.9   -6.8  +o, -t, +f, #>n unknown mark
+hmetsedete#dre   hometsedetendre    homme et se détendre         0.2   -8.0  +o, #>n unknown mark
+hmetsedete#dre   hometsedefendre    homme et se défendre         0.9   -6.8  +o, -t, +f, #>n unknown mark
 hmetsedete#dre   hometsefetandre    homme et se fait tendre      0.8   -7.4  +o, d>f stroke, e>a ear, #>n unknown mark
 
 udlquun          udekelkun          ou de quelqu'un              2.6   -3.6  +e, +k, +e, q>k ear, -u

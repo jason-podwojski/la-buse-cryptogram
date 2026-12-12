@@ -1,82 +1,82 @@
 
-FUNEKORT   (context: t�te cheval �)   chance 4.31 +- 0.49   best is -1.1 sd from chance
+FUNEKORT   (context: tête cheval …)   chance 4.31 +- 0.49   best is -1.1 sd from chance
     3.77  fun alors                                e>a ear; k>l dot; t>s dot
     3.81  [f] une lors                             k>l dot; t>s dot
     3.82  fume lors                                n>m dot; k>l dot; t>s dot
     3.93  fumee lors                               n>m dot; add e (double); k>l dot; t>s dot
     3.94  lune lors                                f>l stroke; k>l dot; t>s dot
 
-PERTOTITOUSN   (context: sur le passage de la � voulez)   chance 3.97 +- 0.27   best is -1.8 sd from chance
+PERTOTITOUSN   (context: sur le passage de la … voulez)   chance 3.97 +- 0.27   best is -1.8 sd from chance
     3.49  part aussi~ tous                         e>a ear; t>s dot; drop n
     3.53  perte~ aussi~ tous                       t>s dot; drop n
     3.57  part aussi~ tous [n]                     e>a ear; t>s dot
     3.61  perte~ aussi~ tous [n]                   t>s dot
     3.64  part aussi~ tout                         e>a ear; t>s dot; s>t dot; drop n
 
-DHRENGT   (context: pour emp�cher une femme � vous n'avez qu'�)   chance 4.90 +- 0.36   best is -1.0 sd from chance
+DHRENGT   (context: pour empêcher une femme … vous n'avez qu'à)   chance 4.90 +- 0.36   best is -1.0 sd from chance
     4.56  dh rangs~                                t>s dot
     4.58  [d] granit~                              h>g dot; g>i stroke
     4.59  [d] grenat                               h>g dot; g>a stroke
     4.70  [d] harengs                              add a; t>s dot
     4.78  dh rangs                                 e>a ear; t>s dot
 
-QESEAJ   (context: 2 coeurs � t�te cheval)   chance 4.16 +- 0.34   best is +0.8 sd from chance
+QESEAJ   (context: 2 coeurs … tête cheval)   chance 4.16 +- 0.34   best is +0.8 sd from chance
     4.44  [q] essayage~                            as drawn / by ear
     4.69  rescapes~                                q>r dot; e>c stroke; j>p stroke
     4.75  reseau [j]                               q>r dot; add u
     4.86  cette a [j]                              q>c ear; s>t dot; add t (double)
     4.94  cette~ a [j]                             q>c ear; s>t dot
 
-HMETSEDETE   (context: se faire d'un �)   chance 4.05 +- 0.32   best is -1.3 sd from chance
+HMETSEDETE   (context: se faire d'un …)   chance 4.05 +- 0.32   best is -1.3 sd from chance
     3.63  [h] messe cette                          t>s dot; d>c dot; add t (double)
     3.65  [h] mette cette                          s>t dot; d>c dot; add t (double)
     3.68  [h] messe cette~                         t>s dot; d>c dot
     3.70  [h] mette cette~                         s>t dot; d>c dot
     3.76  hesse cette                              drop m; t>s dot; d>c dot; add t (double)
 
-VENGRAAIETPOR   (context: et pour � �pingle ou aiguille)   chance 4.23 +- 0.39   best is -1.8 sd from chance
+VENGRAAIETPOR   (context: et pour … épingle ou aiguille)   chance 4.23 +- 0.39   best is -1.8 sd from chance
     3.53  venir baie sport~                        g>i stroke; a>b dot; t>s dot
     3.58  venir baie tour                          g>i stroke; a>b dot; p>o dot; o>u ear
     3.63  venir baies pour                         g>i stroke; a>b dot; t>s dot; add u
     3.64  venir a ai et pour                       g>i stroke; add u
     3.64  venir baies par                          g>i stroke; a>b dot; t>s dot; o>a hand
 
-JNOURLAIREPITER   (context: sur l'oreille � un chien turc)   chance 4.09 +- 0.24   best is -3.8 sd from chance
+JNOURLAIREPITER   (context: sur l'oreille … un chien turc)   chance 4.09 +- 0.24   best is -3.8 sd from chance
     3.18  jour faire pisser                        drop n; l>f stroke; t>s dot; add s (double)
     3.21  jour faire pisser~                       drop n; l>f stroke; t>s dot
     3.25  jour faire poser                         drop n; l>f stroke; i>o stroke; t>s dot
     3.29  pour faire pisser                        j>p stroke; drop n; l>f stroke; t>s dot; add s (double)
     3.29  jour faire potter                        drop n; l>f stroke; i>o stroke; add t (double)
 
-EFOVTRE   (context: miel � vous en faites)   chance 4.37 +- 0.60   best is -1.7 sd from chance
+EFOVTRE   (context: miel … vous en faites)   chance 4.37 +- 0.60   best is -1.7 sd from chance
     3.36  [e] foutre                               v>u dot
     3.57  foutre                                   e>f dot; drop f; v>u dot
     4.15  [e] votre                                f>v ear; drop v
     4.21  ef outre                                 v>u dot
     4.36  effort re                                add f (double); v>r hand
 
-UNLENEN   (context: un chien turc � de la merde)   chance 4.28 +- 0.59   best is -1.4 sd from chance
+UNLENEN   (context: un chien turc … de la merde)   chance 4.28 +- 0.59   best is -1.4 sd from chance
     3.45  uniquement~                              add i; l>k dot; n>m dot
     3.65  une en en                                l>e stroke+dot
     3.66  un lepen                                 n>p stroke
     3.69  un leman~                                n>m dot
     3.72  un genant~                               l>j stroke
 
-RUNVOVLENQUILNISEIUDFKU   (context: et sur � une femme qui)   chance 4.24 +- 0.19   best is -2.8 sd from chance
+RUNVOVLENQUILNISEIUDFKU   (context: et sur … une femme qui)   chance 4.24 +- 0.19   best is -2.8 sd from chance
     3.70  run voulaient~ qui lui sein decu~        v>u dot; n>u hand; u>n hand; f>e dot
     3.76  [r] un voulaient~ qui lui sein decu~     v>u dot; n>u hand; u>n hand; f>e dot
     3.76  run voulaient~ qui lui sein decu         v>u dot; n>u hand; u>n hand; f>e dot; k>c ear
     3.81  run voulaient~ qui lui secu decu~        v>u dot; n>u hand; i>c stroke; f>e dot
     3.81  run voulaient~ qui lui sais decu~        v>u dot; n>u hand; e>a ear; u>s turned; f>e dot
 
-RESSCFVMM   (context: un homme �)   chance 4.46 +- 0.52   best is -0.3 sd from chance
+RESSCFVMM   (context: un homme …)   chance 4.46 +- 0.52   best is -0.3 sd from chance
     4.32  reste fume                               s>t dot; c>e stroke; v>u dot; m>e turned
     4.42  reste fumee                              s>t dot; c>e stroke; v>u dot; m>e turned; add e (double)
     4.43  reste from                               s>t dot; c>e stroke; v>r hand; m>o stroke
     4.53  restee une                               s>t dot; c>e stroke; f>e dot; v>u dot; m>n dot; m>e turned
     4.54  reste une                                s>t dot; drop c; f>e dot; v>u dot; m>n dot; m>e turned
 
-NRENDREUDLQUUNDIFFURQECIEEFURTETLESL   (context: il faut �)   chance 3.93 +- 0.22   best is -3.4 sd from chance
+NRENDREUDLQUUNDIFFURQECIEEFURTETLESL   (context: il faut …)   chance 3.93 +- 0.22   best is -3.4 sd from chance
     3.19  prendre~ quelquun different~ ceci effort et les n>p stroke; e>q turned; d>e stroke+dot; f>e dot; drop u; q>c ear; e>f dot; u>o ear; drop l
     3.21  prendre~ quelquun different~ ceci effort et les [l] n>p stroke; e>q turned; d>e stroke+dot; f>e dot; drop u; q>c ear; e>f dot; u>o ear
     3.22  prendre~ quelquun ailleurs~ ceci effort et les n>p stroke; e>q turned; d>e stroke+dot; d>a stroke+dot; f>l stroke; f>e dot; q>c ear; e>f dot; u>o ear; drop l
